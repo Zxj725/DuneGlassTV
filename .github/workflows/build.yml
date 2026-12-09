@@ -9,8 +9,8 @@ jobs:
         with: { java-version: '17', distribution: 'temurin' }
       - uses: gradle/actions/setup-gradle@v3
         with: { gradle-version: '8.4' }
-      - run: gradle assembleRelease
+      - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: DuneGlassTV-armeabi-v7a-32bit
-          path: app/build/outputs/apk/release/*.apk
+          path: app/build/outputs/apk/debug/*.apk
